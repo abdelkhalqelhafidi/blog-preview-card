@@ -1,0 +1,153 @@
+* {
+                box-sizing: content-box;
+}
+
+body {
+                font-size: 1em;
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: var(--bccolorbody);
+}
+
+/* creat variable from use in file style*/
+:root {
+                --bccolorbody: hsl(47, 88%, 63%);
+                --bkcolor-main: hsl(0, 100%, 97%);
+                --fontsize-pragraph: 0.9 em;
+                --font-size-title: 1.3em;
+                --color-text: hsl(0, 1%, 62%);
+                --font-weight-pargraph: 300;
+                --padding-start-content: 1em
+}
+
+/* style main ==> content */
+main {
+                width: 23em;
+                height: 90vh;
+                background-color: var(--bkcolor-main);
+                margin-inline: auto;
+                padding-block: 2.5em;
+                box-shadow: 3px 3px 6px 5px black;
+
+}
+
+.image-article {
+                width: 22em;
+                height: 36vh;
+
+                margin-inline: auto;
+
+}
+
+.image-article img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 1em;
+}
+
+a,
+span {
+                display: block;
+
+
+}
+
+/* style font size and font wieght element*/
+a,
+span,
+p {
+                font-size: var(--fontsize-pragraph);
+                font-weight: var(--font-weight-pargraph);
+}
+
+a {
+
+                width: 5em;
+                height: 1.4em;
+                background-color: var(--bccolorbody);
+                border-radius: 9%;
+                text-decoration: none;
+                margin-inline-start: var(--padding-start-content);
+                margin-block-start: var(--padding-start-content);
+                color: rgba(0, 0, 0, 0.692);
+                text-align: center;
+}
+
+section span,
+p {
+                color: var(--color-text);
+
+}
+
+h1 {
+                font-size: 1.3em;
+                font-weight: 600;
+}
+
+.image-user {
+                display: flex;
+                justify-content: flex-start;
+
+}
+
+.image-user img {
+                width: 40px;
+                height: 40px;
+}
+
+.image-user span {
+                margin-block-start: 0.5em;
+                margin-inline-start: 0.8em;
+}
+
+
+section span,
+h1,
+p,
+.image-user {
+                padding-inline-start: var(--padding-start-content);
+                margin-block-start: 1em;
+}
+
+
+/*responsive screen > 767px*/
+
+@media (min-width :44em) {
+                main {
+                                height: 70vh;
+                                margin-block: 2em;
+
+                }
+
+                .image-article {
+                                width: 21em;
+                                height: 30vh;
+                }
+
+                h1 {
+                                font-size: 1.2em;
+                }
+
+                p,
+                span {
+                                font-size: 0.8em;
+                }
+}
+
+
+
+
+
+
+
+
+
+.attribution {
+                font-size: 0.6875rem;
+                text-align: center;
+                margin-top: 10em;
+}
+
+.attribution a {
+                color: hsl(228, 45%, 44%);
+}
