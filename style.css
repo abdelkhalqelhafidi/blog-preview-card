@@ -16,7 +16,8 @@ body {
                 --font-size-title: 1.3em;
                 --color-text: hsl(0, 1%, 62%);
                 --font-weight-pargraph: 300;
-                --padding-start-content: 1em
+                --padding-start-content: 1em;
+                --border-radius: 1em
 }
 
 /* style main ==> content */
@@ -42,7 +43,7 @@ main {
                 width: 100%;
                 height: 100%;
                 object-fit: cover;
-                border-radius: 1em;
+                border-radius: var(--border-radius);
 }
 
 a,
@@ -80,7 +81,7 @@ p {
 }
 
 h1 {
-                font-size: 1.3em;
+                font-size: var(--font-size-title);
                 font-weight: 600;
 }
 
@@ -91,8 +92,8 @@ h1 {
 }
 
 .image-user img {
-                width: 40px;
-                height: 40px;
+                width: 2.5em;
+                height: 2.5em;
 }
 
 .image-user span {
@@ -124,10 +125,6 @@ p,
                                 height: 30vh;
                 }
 
-                h1 {
-                                font-size: 1.2em;
-                }
-
                 p,
                 span {
                                 font-size: 0.8em;
@@ -145,7 +142,7 @@ p,
 .attribution {
                 font-size: 0.6875rem;
                 text-align: center;
-                margin-top: 10em;
+                margin-block-start: 10em;
 }
 
 .attribution a {
